@@ -1,0 +1,57 @@
+{
+  "currency": "aud",
+  "products": [
+    {
+      "id": "paddock-overcoat",
+      "name": "Paddock Overcoat",
+      "category": "Outerwear",
+      "material": "Wool blend",
+      "colours": ["Charcoal", "Stone"],
+      "sizes": ["S", "M", "L", "XL"],
+      "price": null,
+      "image": "",
+      "tone": "#A9A496",
+      "description": "A long, unstructured overcoat in a dense wool blend. Roomy enough to layer over a knit, cut clean enough for town.",
+      "details": ["Wool blend shell, cotton lining", "Two deep patch pockets", "Horn-look buttons", "Dry clean only"]
+    },
+    {
+      "id": "merino-crew-knit",
+      "name": "Merino Crew Knit",
+      "category": "Knitwear",
+      "material": "Fine merino",
+      "colours": ["Oat", "Charcoal", "Olive"],
+      "sizes": ["S", "M", "L", "XL"],
+      "price": null,
+      "image": "",
+      "tone": "#C4BDAE",
+      "description": "A fine-gauge merino crew neck. Warm without weight and soft enough to wear next to the skin.",
+      "details": ["100% merino wool", "Ribbed collar, cuffs and hem", "Regular fit", "Cool hand wash"]
+    },
+    {
+      "id": "field-overshirt",
+      "name": "Field Overshirt",
+      "category": "Shirts",
+      "material": "Cotton drill",
+      "colours": ["Olive", "Stone"],
+      "sizes": ["S", "M", "L", "XL"],
+      "price": null,
+      "image": "",
+      "tone": "#9A9A82",
+      "description": "A heavyweight overshirt in tough cotton drill. Wear it open over a tee or buttoned up as a light jacket.",
+      "details": ["100% cotton drill", "Two chest pockets with flaps", "Relaxed fit", "Machine wash cold"]
+    },
+    {
+      "id": "tailored-chino",
+      "name": "Tailored Chino",
+      "category": "Trousers",
+      "material": "Cotton twill",
+      "colours": ["Stone", "Navy", "Olive"],
+      "sizes": ["30", "32", "34", "36", "38"],
+      "price": null,
+      "image": "",
+      "tone": "#BDB6A5",
+      "description": "A straight, tapered chino in cotton twill with a little stretch. Smart enough for dinner, tough enough for the weekend.",
+      "details": ["98% cotton, 2% elastane", "Mid rise, tapered leg", "Belt loops and back pockets", "Machine wash cold"]
+    }
+  ]
+}
