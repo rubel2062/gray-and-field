@@ -1,8 +1,9 @@
 /* Gray & Field — site styles
    Palette: stone ground, charcoal ink, field olive. Type: Newsreader (headings), Hanken Grotesk (text). */
 :root{
-  --ground:#ECE9E3; --panel:#DCD7CC; --line:#CFCAC0; --ink:#1F201C; --muted:#5D5A52; --body:#45433D;
-  --dark:#24261F; --dark-text:#E9E5DC; --dark-muted:#CFCABD; --olive:#4E5536; --sage:#C9CDA8;
+  /* Monochrome luxury palette: white ground, black ink, soft warm greys */
+  --ground:#FFFFFF; --panel:#F6F5F3; --line:#E4E1DC; --ink:#111111; --muted:#6B6966; --body:#3A3937;
+  --dark:#111111; --dark-text:#FFFFFF; --dark-muted:#BDBAB5; --olive:#111111; --sage:#D9D6D0; --hover:#5A5856;
   --pad:clamp(20px,4vw,56px);
   --serif:'Newsreader',Georgia,serif; --sans:'Hanken Grotesk',system-ui,-apple-system,sans-serif;
 }
@@ -11,25 +12,25 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
-a:hover{color:var(--olive)}
+a:hover{color:var(--hover)}
 button{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--olive);outline-offset:3px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .serif{font-family:var(--serif);font-weight:300}
 .wrap{padding-left:var(--pad);padding-right:var(--pad)}
 .eyebrow{margin:0 0 12px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .h2{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(32px,3.4vw,48px);line-height:1.1}
 .link-line{display:inline-block;padding:10px 0;border-bottom:1px solid currentColor;font-size:14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;background:var(--ink);color:var(--ground);border:0;font-size:14px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
-.btn:hover{background:var(--olive);color:var(--ground)}
-.btn[disabled]{background:#8F8A7C;cursor:not-allowed}
+.btn:hover{background:#3A3937;color:var(--ground)}
+.btn[disabled]{background:#A8A5A0;cursor:not-allowed}
 .btn--wide{width:100%}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ruler{height:14px;margin:0 var(--pad);opacity:.55;background-image:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 12px),repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 60px);background-size:100% 6px,100% 14px;background-repeat:no-repeat;background-position:bottom left}
 
 /* Photo slot: shows the product/campaign image, or a labelled tone block until you add one */
-.photo{position:relative;background:var(--tone,#B9B3A6);overflow:hidden}
+.photo{position:relative;background:var(--tone,#EEECE8);overflow:hidden}
 .photo img{width:100%;height:100%;object-fit:cover}
-.photo__label{position:absolute;left:14px;bottom:14px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#2D2B26;background:var(--ground);padding:6px 8px}
+.photo__label{position:absolute;left:14px;bottom:14px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#111111;background:var(--ground);padding:6px 8px}
 
 /* Top line + header */
 .topline{background:var(--ink);color:var(--dark-text);font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:10px 16px}
@@ -80,11 +81,11 @@ button{font:inherit;color:inherit}
 .material{background:var(--dark);color:var(--dark-text)}
 .material__inner{display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start}
 .material__intro{flex:1 1 340px}
-.material .eyebrow{color:#B8B29F}
+.material .eyebrow{color:#A8A5A0}
 .material h2{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(34px,3.8vw,56px);line-height:1.08}
 .material h2 em{color:var(--sage)}
 .material__intro p{margin:24px 0 0;font-size:16px;line-height:1.65;color:var(--dark-muted);max-width:440px}
-.fibres{flex:2 1 520px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:#45473D}
+.fibres{flex:2 1 520px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:#2E2D2B}
 .fibre{background:var(--dark);padding:28px 24px 32px}
 .fibre__no{font-family:var(--serif);font-size:44px;font-weight:300;color:var(--sage)}
 .fibre h3{margin:18px 0 8px;font-family:var(--serif);font-weight:400;font-size:24px}
@@ -110,7 +111,7 @@ button{font:inherit;color:inherit}
 .signup h2{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(28px,3vw,40px);line-height:1.1}
 .signup p{margin:12px 0 0;font-size:15px;line-height:1.6;color:var(--body)}
 .signup form{flex:1 1 380px;display:flex;flex-wrap:wrap;gap:12px}
-.signup input{flex:1 1 220px;height:52px;border:1px solid var(--ink);background:var(--ground);padding:0 16px;font:inherit;font-size:15px;color:var(--ink)}
+.signup input{flex:1 1 220px;height:52px;border:1px solid var(--ink);background:#FFFFFF;padding:0 16px;font:inherit;font-size:15px;color:var(--ink)}
 .signup .btn{background:var(--olive)}
 
 /* Footer */
@@ -122,8 +123,8 @@ button{font:inherit;color:inherit}
 .footer__col{display:flex;flex-direction:column;gap:12px}
 .footer__col a{color:var(--dark-text)}
 .footer__col a:hover{color:var(--sage)}
-.footer__h{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8F8A7C}
-.footer__base{margin-top:56px;padding-top:20px;border-top:1px solid #3A3B34;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12px;color:#8F8A7C}
+.footer__h{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9A9793}
+.footer__base{margin-top:56px;padding-top:20px;border-top:1px solid #2E2D2B;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12px;color:#9A9793}
 
 /* Shop page */
 .shop-head{padding-top:56px;padding-bottom:24px}
@@ -151,7 +152,7 @@ button{font:inherit;color:inherit}
 .notice{font-size:13px;color:var(--muted);margin-top:10px}
 
 /* Bag drawer */
-.scrim{position:fixed;inset:0;background:rgba(31,32,28,.45);z-index:40}
+.scrim{position:fixed;inset:0;background:rgba(17,17,17,.4);z-index:40}
 .drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--ground);z-index:50;display:flex;flex-direction:column;box-shadow:-20px 0 40px rgba(0,0,0,.12)}
 .drawer[hidden],.scrim[hidden]{display:none}
 .drawer__head{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
